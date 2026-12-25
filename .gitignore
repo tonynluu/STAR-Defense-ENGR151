@@ -1,0 +1,25 @@
+# Local Wi-Fi and Blynk settings
+secrets.h
+
+# Compiled firmware can contain the device token and Wi-Fi password.
+/STAR_Defense_Code/**/build/
+/STAR_Defense_Code/**/.pio/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Altium local history, previews, generated reports and workspace state
+/STAR_DEFENSE_HW/History/
+/STAR_DEFENSE_HW/__Previews/
+/STAR_DEFENSE_HW/Project Logs*/
+/STAR_DEFENSE_HW/Project Outputs*/
+*.PrjPcbStructure
+*.PrjPCBStructure
+*.PcbDocPreview
+*.SchDocPreview
+*.$$$
+*.~(*).Zip
+
+Thumbs.db
+.DS_Store

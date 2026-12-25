@@ -1,0 +1,6 @@
+# Preserve Altium compound documents byte-for-byte.
+*.PcbDoc binary
+*.SchDoc binary
+*.PcbLib binary
+*.SchLib binary
+*.PrjPcb text eol=crlf
